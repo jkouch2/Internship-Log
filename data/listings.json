@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T01:17:16.766493+00:00",
-  "count": 77,
+  "generated_at": "2026-12-02T01:27:33.895541+00:00",
+  "count": 68,
   "listings": [
     {
       "id": "greenhouse-xairatherapeutics-5225658007",
@@ -189,7 +189,7 @@
       "title": "Grad Intern - Pathology Lab",
       "location": "US - California - South San Francisco",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467",
-      "posted_at": "Posted 21 Days Ago",
+      "posted_at": "Posted 22 Days Ago",
       "source": "workday",
       "tags": [
         "lab"
@@ -201,10 +201,34 @@
       "title": "Grad Intern - Computational Chemistry (summer 2027)",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "source": "workday",
       "tags": [
         "computational"
+      ]
+    },
+    {
+      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
+      "company": "Amgen",
+      "title": "Grad Intern \u2013 Computational Chemistry\u00a0(summer 2027)",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
+      "posted_at": "Posted 19 Days Ago",
+      "source": "workday",
+      "tags": [
+        "computational"
+      ]
+    },
+    {
+      "id": "workday-amgen-/job/US---California---Thousand-Oaks/Grad-Intern---Protein-Engineering--Summer-2027-_R-261826",
+      "company": "Amgen",
+      "title": "Grad Intern \u2013 Protein Engineering (Summer 2027)",
+      "location": "US - California - Thousand Oaks",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Grad-Intern---Protein-Engineering--Summer-2027-_R-261826",
+      "posted_at": "Posted 14 Days Ago",
+      "source": "workday",
+      "tags": [
+        "protein"
       ]
     },
     {
@@ -374,6 +398,16 @@
       "location": "Somerville, MA",
       "url": "https://careers.formlabs.com/job/8212703/apply/?gh_jid=8212703",
       "posted_at": "2026-11-30T11:40:32-05:00",
+      "source": "greenhouse",
+      "tags": []
+    },
+    {
+      "id": "greenhouse-formlabs-8434896",
+      "company": "Formlabs",
+      "title": "Business Systems Engineer Intern (Summer 2027)",
+      "location": "Somerville, MA",
+      "url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
+      "posted_at": "2026-12-01T15:59:42-05:00",
       "source": "greenhouse",
       "tags": []
     },
@@ -578,6 +612,16 @@
       "tags": []
     },
     {
+      "id": "greenhouse-formlabs-8434614",
+      "company": "Formlabs",
+      "title": "Technology Operations Intern (Summer 2027)",
+      "location": "Somerville, MA",
+      "url": "https://careers.formlabs.com/job/8434614/apply/?gh_jid=8434614",
+      "posted_at": "2026-12-01T14:35:35-05:00",
+      "source": "greenhouse",
+      "tags": []
+    },
+    {
       "id": "greenhouse-formlabs-8395549",
       "company": "Formlabs",
       "title": "Video Content Creator Intern (Summer 2027)",
@@ -588,132 +632,12 @@
       "tags": []
     },
     {
-      "id": "workday-stryker-/job/Skawina-Poland/HR-Administration-Intern_R568706-1",
-      "company": "Stryker",
-      "title": "HR Administration Intern",
-      "location": "Skawina, Poland",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Skawina-Poland/HR-Administration-Intern_R568706-1",
-      "posted_at": "Posted 13 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Alcobendas-Spain/HR-Transformation-Intern_R575042",
-      "company": "Stryker",
-      "title": "HR Transformation Intern",
-      "location": "Alcobendas, Spain",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Alcobendas-Spain/HR-Transformation-Intern_R575042",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578456",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Roma, Rome Via Alexandre Gustave Eiffel 13/15",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578456",
-      "posted_at": "Posted 5 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Rome-Italy/Customer-Service-Intern_R578542",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Rome, Italy",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Rome-Italy/Customer-Service-Intern_R578542",
-      "posted_at": "Posted 5 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578454",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Roma, Rome Via Alexandre Gustave Eiffel 13/15",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578454",
-      "posted_at": "Posted 5 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Rome-Italy/Customer-Service-Intern_R578534",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Rome, Italy",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Rome-Italy/Customer-Service-Intern_R578534",
-      "posted_at": "Posted 4 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Warsaw-Poland/Intern--Professional-Affairs-Specialist_R576481",
-      "company": "Stryker",
-      "title": "Intern, Professional Affairs Specialist",
-      "location": "Warsaw, Poland",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Warsaw-Poland/Intern--Professional-Affairs-Specialist_R576481",
-      "posted_at": "Posted 13 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Portage-Michigan/Product-Interaction-Design-Intern---Portage--MI_R572833",
-      "company": "Stryker",
-      "title": "Summer 2027 Intern - Industrial Design, User Experience - Michigan",
-      "location": "Portage, Michigan",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Portage-Michigan/Product-Interaction-Design-Intern---Portage--MI_R572833",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Masovian-Warsaw-Rondo-Daszynskiego-1/Discover-Internship-with-Romanian---English-Language_R577071",
-      "company": "Stryker",
-      "title": "Discover Internship with Romanian & English Language",
-      "location": "Masovian, Warsaw Rondo Daszynskiego 1",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Masovian-Warsaw-Rondo-Daszynskiego-1/Discover-Internship-with-Romanian---English-Language_R577071",
-      "posted_at": "Posted 5 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-regeneron-/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Transactions-Law-Group_R53314-1",
-      "company": "Regeneron",
-      "title": "2027 Summer Intern Transactions Law Group",
-      "location": "SLEEPY HOLLOW",
-      "url": "https://regeneron.wd1.myworkdayjobs.com/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Transactions-Law-Group_R53314-1",
-      "posted_at": "Posted 5 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-regeneron-/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Data-Privacy_R53313",
-      "company": "Regeneron",
-      "title": "2027 Summer Intern Data Privacy",
-      "location": "SLEEPY HOLLOW",
-      "url": "https://regeneron.wd1.myworkdayjobs.com/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Data-Privacy_R53313",
-      "posted_at": "Posted 5 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-regeneron-/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Corporate-Governance---Securities_R53311",
-      "company": "Regeneron",
-      "title": "2027 Summer Intern Corporate Governance & Securities",
-      "location": "SLEEPY HOLLOW",
-      "url": "https://regeneron.wd1.myworkdayjobs.com/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Corporate-Governance---Securities_R53311",
-      "posted_at": "Posted 5 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
       "id": "workday-amgen-/job/Netherlands---Breda/Data---Analytics-Intern_R-261001",
       "company": "Amgen",
       "title": "Data & Analytics Intern",
       "location": "Netherlands - Breda",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/Netherlands---Breda/Data---Analytics-Intern_R-261001",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -723,7 +647,7 @@
       "title": "Contracts & Pricing Operations Intern",
       "location": "Netherlands - Breda",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/Netherlands---Breda/Global-Contracts---Pricing-Operations-Intern_R-260999",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -733,7 +657,7 @@
       "title": "Global Transportation Excellence Intern",
       "location": "Netherlands - Breda",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/Netherlands---Breda/Global-Transportation-Excellence-Intern_R-261004",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -743,7 +667,7 @@
       "title": "Grad Intern - Inflammation (Summer 2027)",
       "location": "US - California - South San Francisco",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 14 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -753,7 +677,7 @@
       "title": "Grad Intern \u2013 Amgen Library (Summer 2027)",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 29 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -763,7 +687,7 @@
       "title": "Undergrad Clinical Immunology Intern (Summer 2027)",
       "location": "US - California - Thousand Oaks",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Undergrad-Clinical-Immunology-Intern--Summer-2027-_R-259640",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -773,7 +697,17 @@
       "title": "Translational Sciences undergrad intern (Summer 2027)",
       "location": "US - California - South San Francisco",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Translational-Sciences-undergrad-intern--Summer-2027-_R-260532",
-      "posted_at": "Posted 24 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---PKDM-BA--Summer-2027-_R-261206",
+      "company": "Amgen",
+      "title": "Grad Intern - PKDM-BA (Summer 2027)",
+      "location": "US - California - South San Francisco",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---PKDM-BA--Summer-2027-_R-261206",
+      "posted_at": "Posted 19 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -784,26 +718,6 @@
       "location": "San Diego, California",
       "url": "https://dexcom.wd1.myworkdayjobs.com/job/San-Diego-California/XMLNAME-2027-US-Summer-Internship---Early-Interest_JR116511",
       "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-medtronic-/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958",
-      "company": "Medtronic",
-      "title": "Clinical Technologist Intern - Cardiovascular",
-      "location": "2 Locations",
-      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958",
-      "posted_at": "Posted 12 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-medtronic-/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
-      "company": "Medtronic",
-      "title": "Associate Clinical Experience (ACE) Intern \u2013 Summer 2027",
-      "location": "50 Locations",
-      "url": "https://medtronic.wd1.myworkdayjobs.com/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
-      "posted_at": "Posted Today",
       "source": "workday",
       "tags": []
     }
