@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T19:58:13.160525+00:00",
-  "count": 53,
+  "generated_at": "2026-12-06T06:13:44.247679+00:00",
+  "count": 54,
   "listings": [
     {
       "id": "greenhouse-xairatherapeutics-5225658007",
@@ -559,6 +559,16 @@
       "url": "https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549",
       "posted_at": "2026-12-04T14:22:26-05:00",
       "source": "greenhouse",
+      "tags": []
+    },
+    {
+      "id": "workday-dexcom-/job/San-Diego-California/XMLNAME-2027-US-Summer-Internship---Early-Interest_JR116511",
+      "company": "Dexcom",
+      "title": "2027 US Summer Internship - Early Interest",
+      "location": "San Diego, California",
+      "url": "https://dexcom.wd1.myworkdayjobs.com/job/San-Diego-California/XMLNAME-2027-US-Summer-Internship---Early-Interest_JR116511",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
       "tags": []
     }
   ]
