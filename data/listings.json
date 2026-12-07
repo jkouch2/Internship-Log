@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T19:57:33.742790+00:00",
-  "count": 70,
+  "generated_at": "2026-12-07T06:42:06.526290+00:00",
+  "count": 57,
   "listings": [
     {
       "id": "greenhouse-xairatherapeutics-5225658007",
@@ -169,54 +169,6 @@
       "source": "greenhouse",
       "tags": [
         "hardware"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467",
-      "company": "Amgen",
-      "title": "Grad Intern - Pathology Lab",
-      "location": "US - California - South San Francisco",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467",
-      "posted_at": "Posted 27 Days Ago",
-      "source": "workday",
-      "tags": [
-        "lab"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449",
-      "company": "Amgen",
-      "title": "Grad Intern - Computational Chemistry (summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449",
-      "posted_at": "Posted 24 Days Ago",
-      "source": "workday",
-      "tags": [
-        "computational"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
-      "company": "Amgen",
-      "title": "Grad Intern \u2013 Computational Chemistry\u00a0(summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
-      "posted_at": "Posted 24 Days Ago",
-      "source": "workday",
-      "tags": [
-        "computational"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/US---California---Thousand-Oaks/Grad-Intern---Protein-Engineering--Summer-2027-_R-261826",
-      "company": "Amgen",
-      "title": "Grad Intern \u2013 Protein Engineering (Summer 2027)",
-      "location": "US - California - Thousand Oaks",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Grad-Intern---Protein-Engineering--Summer-2027-_R-261826",
-      "posted_at": "Posted 19 Days Ago",
-      "source": "workday",
-      "tags": [
-        "protein"
       ]
     },
     {
@@ -607,96 +559,6 @@
       "url": "https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549",
       "posted_at": "2026-12-04T14:22:26-05:00",
       "source": "greenhouse",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/Netherlands---Breda/Data---Analytics-Intern_R-261001",
-      "company": "Amgen",
-      "title": "Data & Analytics Intern",
-      "location": "Netherlands - Breda",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/Netherlands---Breda/Data---Analytics-Intern_R-261001",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/Netherlands---Breda/Global-Contracts---Pricing-Operations-Intern_R-260999",
-      "company": "Amgen",
-      "title": "Contracts & Pricing Operations Intern",
-      "location": "Netherlands - Breda",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/Netherlands---Breda/Global-Contracts---Pricing-Operations-Intern_R-260999",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878",
-      "company": "Amgen",
-      "title": "Grad Intern - Inflammation (Summer 2027)",
-      "location": "US - California - South San Francisco",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878",
-      "posted_at": "Posted 19 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871",
-      "company": "Amgen",
-      "title": "Grad Intern \u2013 Amgen Library (Summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/US---California---Thousand-Oaks/Undergrad-Clinical-Immunology-Intern--Summer-2027-_R-259640",
-      "company": "Amgen",
-      "title": "Undergrad Clinical Immunology Intern (Summer 2027)",
-      "location": "US - California - Thousand Oaks",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Undergrad-Clinical-Immunology-Intern--Summer-2027-_R-259640",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/US---California---South-San-Francisco/Translational-Sciences-undergrad-intern--Summer-2027-_R-260532",
-      "company": "Amgen",
-      "title": "Translational Sciences undergrad intern (Summer 2027)",
-      "location": "US - California - South San Francisco",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Translational-Sciences-undergrad-intern--Summer-2027-_R-260532",
-      "posted_at": "Posted 30 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---PKDM-BA--Summer-2027-_R-261206",
-      "company": "Amgen",
-      "title": "Grad Intern - PKDM-BA (Summer 2027)",
-      "location": "US - California - South San Francisco",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---PKDM-BA--Summer-2027-_R-261206",
-      "posted_at": "Posted 24 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Quantitative-Pharmacology--Summer-2027-_R-261804",
-      "company": "Amgen",
-      "title": "Grad Intern - Quantitative Pharmacology (Summer 2027)",
-      "location": "US - California - South San Francisco",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Quantitative-Pharmacology--Summer-2027-_R-261804",
-      "posted_at": "Posted 19 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-edwards-/job/Spain-Valencia/Internship-Program-Spain---Quality-Compliance-Intern_Req-52842",
-      "company": "Edwards",
-      "title": "Internship Program Spain - Quality Compliance Intern",
-      "location": "Spain-Valencia",
-      "url": "https://edwards.wd5.myworkdayjobs.com/job/Spain-Valencia/Internship-Program-Spain---Quality-Compliance-Intern_Req-52842",
-      "posted_at": "Posted 2 Days Ago",
-      "source": "workday",
       "tags": []
     },
     {
