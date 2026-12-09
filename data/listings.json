@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T03:20:41.591167+00:00",
-  "count": 65,
+  "generated_at": "2026-12-09T20:06:50.815332+00:00",
+  "count": 66,
   "listings": [
     {
       "id": "greenhouse-xairatherapeutics-5225658007",
@@ -177,7 +177,7 @@
       "title": "Grad Intern - Pathology Lab",
       "location": "US - California - South San Francisco",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "source": "workday",
       "tags": [
         "lab"
@@ -189,7 +189,7 @@
       "title": "Grad Intern - Computational Chemistry (summer 2027)",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "source": "workday",
       "tags": [
         "computational"
@@ -201,7 +201,7 @@
       "title": "Grad Intern \u2013 Computational Chemistry\u00a0(summer 2027)",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "source": "workday",
       "tags": [
         "computational"
@@ -213,7 +213,7 @@
       "title": "Grad Intern \u2013 Protein Engineering (Summer 2027)",
       "location": "US - California - Thousand Oaks",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Grad-Intern---Protein-Engineering--Summer-2027-_R-261826",
-      "posted_at": "Posted 21 Days Ago",
+      "posted_at": "Posted 22 Days Ago",
       "source": "workday",
       "tags": [
         "protein"
@@ -535,7 +535,7 @@
       "title": "Print Production Intern (Summer 2027)",
       "location": "Somerville, MA",
       "url": "https://careers.formlabs.com/job/8399923/apply/?gh_jid=8399923",
-      "posted_at": "2026-12-03T11:56:02-05:00",
+      "posted_at": "2026-12-09T11:41:21-05:00",
       "source": "greenhouse",
       "tags": []
     },
@@ -546,6 +546,16 @@
       "location": "Somerville, MA",
       "url": "https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209",
       "posted_at": "2026-11-12T17:21:52-05:00",
+      "source": "greenhouse",
+      "tags": []
+    },
+    {
+      "id": "greenhouse-formlabs-8400491",
+      "company": "Formlabs",
+      "title": "Social Media Intern (Summer 2027)",
+      "location": "Somerville, MA",
+      "url": "https://careers.formlabs.com/job/8400491/apply/?gh_jid=8400491",
+      "posted_at": "2026-12-09T09:01:45-05:00",
       "source": "greenhouse",
       "tags": []
     },
@@ -635,7 +645,7 @@
       "title": "Grad Intern - Biostatistics (Summer 2027)",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Biostatistics--Summer-2027-_R-259820",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted Yesterday",
       "source": "workday",
       "tags": []
     },
@@ -645,7 +655,7 @@
       "title": "Grad Intern - Inflammation (Summer 2027)",
       "location": "US - California - South San Francisco",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878",
-      "posted_at": "Posted 21 Days Ago",
+      "posted_at": "Posted 22 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -685,7 +695,7 @@
       "title": "Grad Intern - PKDM-BA (Summer 2027)",
       "location": "US - California - South San Francisco",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---PKDM-BA--Summer-2027-_R-261206",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "source": "workday",
       "tags": []
     }
