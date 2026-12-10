@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:06:50.815332+00:00",
+  "generated_at": "2026-12-10T13:24:50.000515+00:00",
   "count": 66,
   "listings": [
     {
@@ -169,54 +169,6 @@
       "source": "greenhouse",
       "tags": [
         "hardware"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467",
-      "company": "Amgen",
-      "title": "Grad Intern - Pathology Lab",
-      "location": "US - California - South San Francisco",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467",
-      "posted_at": "Posted 30 Days Ago",
-      "source": "workday",
-      "tags": [
-        "lab"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449",
-      "company": "Amgen",
-      "title": "Grad Intern - Computational Chemistry (summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449",
-      "posted_at": "Posted 27 Days Ago",
-      "source": "workday",
-      "tags": [
-        "computational"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
-      "company": "Amgen",
-      "title": "Grad Intern \u2013 Computational Chemistry\u00a0(summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
-      "posted_at": "Posted 27 Days Ago",
-      "source": "workday",
-      "tags": [
-        "computational"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/US---California---Thousand-Oaks/Grad-Intern---Protein-Engineering--Summer-2027-_R-261826",
-      "company": "Amgen",
-      "title": "Grad Intern \u2013 Protein Engineering (Summer 2027)",
-      "location": "US - California - Thousand Oaks",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Grad-Intern---Protein-Engineering--Summer-2027-_R-261826",
-      "posted_at": "Posted 22 Days Ago",
-      "source": "workday",
-      "tags": [
-        "protein"
       ]
     },
     {
@@ -620,82 +572,122 @@
       "tags": []
     },
     {
-      "id": "workday-amgen-/job/Netherlands---Breda/Data---Analytics-Intern_R-261001",
-      "company": "Amgen",
-      "title": "Data & Analytics Intern",
-      "location": "Netherlands - Breda",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/Netherlands---Breda/Data---Analytics-Intern_R-261001",
+      "id": "workday-stryker-/job/Skawina-Poland/HR-Administration-Intern_R568706-1",
+      "company": "Stryker",
+      "title": "HR Administration Intern",
+      "location": "Skawina, Poland",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Skawina-Poland/HR-Administration-Intern_R568706-1",
+      "posted_at": "Posted 23 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-stryker-/job/Alcobendas-Spain/HR-Transformation-Intern_R575042",
+      "company": "Stryker",
+      "title": "HR Transformation Intern",
+      "location": "Alcobendas, Spain",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Alcobendas-Spain/HR-Transformation-Intern_R575042",
       "posted_at": "Posted 30+ Days Ago",
       "source": "workday",
       "tags": []
     },
     {
-      "id": "workday-amgen-/job/Netherlands---Breda/Global-Contracts---Pricing-Operations-Intern_R-260999",
-      "company": "Amgen",
-      "title": "Contracts & Pricing Operations Intern",
-      "location": "Netherlands - Breda",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/Netherlands---Breda/Global-Contracts---Pricing-Operations-Intern_R-260999",
-      "posted_at": "Posted 30+ Days Ago",
+      "id": "workday-stryker-/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578456",
+      "company": "Stryker",
+      "title": "Customer Service Intern",
+      "location": "Roma, Rome Via Alexandre Gustave Eiffel 13/15",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578456",
+      "posted_at": "Posted 15 Days Ago",
       "source": "workday",
       "tags": []
     },
     {
-      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Biostatistics--Summer-2027-_R-259820",
-      "company": "Amgen",
-      "title": "Grad Intern - Biostatistics (Summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Biostatistics--Summer-2027-_R-259820",
+      "id": "workday-stryker-/job/Rome-Italy/Customer-Service-Intern_R578542",
+      "company": "Stryker",
+      "title": "Customer Service Intern",
+      "location": "Rome, Italy",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Rome-Italy/Customer-Service-Intern_R578542",
+      "posted_at": "Posted 15 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-stryker-/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578454",
+      "company": "Stryker",
+      "title": "Customer Service Intern",
+      "location": "Roma, Rome Via Alexandre Gustave Eiffel 13/15",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578454",
+      "posted_at": "Posted 15 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-stryker-/job/Rome-Italy/Customer-Service-Intern_R578534",
+      "company": "Stryker",
+      "title": "Customer Service Intern",
+      "location": "Rome, Italy",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Rome-Italy/Customer-Service-Intern_R578534",
+      "posted_at": "Posted 14 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-stryker-/job/Selzach-Switzerland/Applications-Engineering-Intern_R579108",
+      "company": "Stryker",
+      "title": "Applications Engineering Intern",
+      "location": "Selzach, Switzerland",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Selzach-Switzerland/Applications-Engineering-Intern_R579108",
+      "posted_at": "Posted 2 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-stryker-/job/Rome-Italy/Customer-Service-Intern_R579151",
+      "company": "Stryker",
+      "title": "Customer Service Intern",
+      "location": "Rome, Italy",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Rome-Italy/Customer-Service-Intern_R579151",
       "posted_at": "Posted Yesterday",
       "source": "workday",
       "tags": []
     },
     {
-      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878",
-      "company": "Amgen",
-      "title": "Grad Intern - Inflammation (Summer 2027)",
-      "location": "US - California - South San Francisco",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878",
-      "posted_at": "Posted 22 Days Ago",
+      "id": "workday-stryker-/job/Warsaw-Poland/Intern--Professional-Affairs-Specialist_R576481",
+      "company": "Stryker",
+      "title": "Intern, Professional Affairs Specialist",
+      "location": "Warsaw, Poland",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Warsaw-Poland/Intern--Professional-Affairs-Specialist_R576481",
+      "posted_at": "Posted 23 Days Ago",
       "source": "workday",
       "tags": []
     },
     {
-      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871",
-      "company": "Amgen",
-      "title": "Grad Intern \u2013 Amgen Library (Summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871",
-      "posted_at": "Posted 30+ Days Ago",
+      "id": "workday-stryker-/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
+      "company": "Stryker",
+      "title": "R&D Engineering Intern",
+      "location": "Tempe, Arizona",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
+      "posted_at": "Posted 2 Days Ago",
       "source": "workday",
       "tags": []
     },
     {
-      "id": "workday-amgen-/job/US---California---Thousand-Oaks/Undergrad-Clinical-Immunology-Intern--Summer-2027-_R-259640",
-      "company": "Amgen",
-      "title": "Undergrad Clinical Immunology Intern (Summer 2027)",
-      "location": "US - California - Thousand Oaks",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Undergrad-Clinical-Immunology-Intern--Summer-2027-_R-259640",
-      "posted_at": "Posted 30+ Days Ago",
+      "id": "workday-stryker-/job/Selzach-Switzerland/Project-Engineering-Intern--m-w-d-_R579107",
+      "company": "Stryker",
+      "title": "Project Engineering Intern (m/w/d)",
+      "location": "Selzach, Switzerland",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Selzach-Switzerland/Project-Engineering-Intern--m-w-d-_R579107",
+      "posted_at": "Posted 3 Days Ago",
       "source": "workday",
       "tags": []
     },
     {
-      "id": "workday-amgen-/job/US---California---South-San-Francisco/Translational-Sciences-undergrad-intern--Summer-2027-_R-260532",
-      "company": "Amgen",
-      "title": "Translational Sciences undergrad intern (Summer 2027)",
-      "location": "US - California - South San Francisco",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Translational-Sciences-undergrad-intern--Summer-2027-_R-260532",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---PKDM-BA--Summer-2027-_R-261206",
-      "company": "Amgen",
-      "title": "Grad Intern - PKDM-BA (Summer 2027)",
-      "location": "US - California - South San Francisco",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---PKDM-BA--Summer-2027-_R-261206",
-      "posted_at": "Posted 27 Days Ago",
+      "id": "workday-stryker-/job/Warsaw-Poland/Discover-Internship-Program--Record-to-Report--RTR-_R577627",
+      "company": "Stryker",
+      "title": "Discover Internship Program, Record to Report (RTR)",
+      "location": "Warsaw, Poland",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Warsaw-Poland/Discover-Internship-Program--Record-to-Report--RTR-_R577627",
+      "posted_at": "Posted 7 Days Ago",
       "source": "workday",
       "tags": []
     }
