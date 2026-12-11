@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T13:24:50.000515+00:00",
-  "count": 66,
+  "generated_at": "2026-12-11T08:57:34.627306+00:00",
+  "count": 52,
   "listings": [
     {
       "id": "greenhouse-xairatherapeutics-5225658007",
@@ -124,18 +124,6 @@
       ]
     },
     {
-      "id": "greenhouse-formlabs-8172226",
-      "company": "Formlabs",
-      "title": "Hardware R&D Engineering Intern (Winter/Spring 2027)",
-      "location": "Somerville, MA",
-      "url": "https://careers.formlabs.com/job/8172226/apply/?gh_jid=8172226",
-      "posted_at": "2026-11-12T17:21:52-05:00",
-      "source": "greenhouse",
-      "tags": [
-        "hardware"
-      ]
-    },
-    {
       "id": "greenhouse-formlabs-8186619",
       "company": "Formlabs",
       "title": "Hardware Reliability Intern (Summer 2027)",
@@ -153,18 +141,6 @@
       "title": "Hardware Systems Integration Intern (Summer 2027)",
       "location": "Somerville, MA",
       "url": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
-      "posted_at": "2026-11-12T17:21:52-05:00",
-      "source": "greenhouse",
-      "tags": [
-        "hardware"
-      ]
-    },
-    {
-      "id": "greenhouse-formlabs-8172004",
-      "company": "Formlabs",
-      "title": "Hardware Systems Integration Intern (Winter/Spring 2027)",
-      "location": "Somerville, MA",
-      "url": "https://careers.formlabs.com/job/8172004/apply/?gh_jid=8172004",
       "posted_at": "2026-11-12T17:21:52-05:00",
       "source": "greenhouse",
       "tags": [
@@ -382,16 +358,6 @@
       "tags": []
     },
     {
-      "id": "greenhouse-formlabs-8172232",
-      "company": "Formlabs",
-      "title": "Industrial Design Intern (Winter/Spring 2027)",
-      "location": "Somerville, MA",
-      "url": "https://careers.formlabs.com/job/8172232/apply/?gh_jid=8172232",
-      "posted_at": "2026-11-12T17:21:52-05:00",
-      "source": "greenhouse",
-      "tags": []
-    },
-    {
       "id": "greenhouse-formlabs-8186604",
       "company": "Formlabs",
       "title": "Manufacturing Engineering Intern (Summer 2027)",
@@ -417,16 +383,6 @@
       "title": "Materials Intern (Summer 2027)",
       "location": "Somerville, MA",
       "url": "https://careers.formlabs.com/job/8212692/apply/?gh_jid=8212692",
-      "posted_at": "2026-11-12T17:21:52-05:00",
-      "source": "greenhouse",
-      "tags": []
-    },
-    {
-      "id": "greenhouse-formlabs-8199092",
-      "company": "Formlabs",
-      "title": "Materials Intern (Winter/Spring 2027)",
-      "location": "Somerville, MA",
-      "url": "https://careers.formlabs.com/job/8199092/apply/?gh_jid=8199092",
       "posted_at": "2026-11-12T17:21:52-05:00",
       "source": "greenhouse",
       "tags": []
@@ -467,16 +423,6 @@
       "title": "Print Process Intern (Summer 2027)",
       "location": "Somerville, MA",
       "url": "https://careers.formlabs.com/job/8201420/apply/?gh_jid=8201420",
-      "posted_at": "2026-11-25T11:15:00-05:00",
-      "source": "greenhouse",
-      "tags": []
-    },
-    {
-      "id": "greenhouse-formlabs-8199269",
-      "company": "Formlabs",
-      "title": "Print Process Intern (Winter/Spring 2027)",
-      "location": "Somerville, MA",
-      "url": "https://careers.formlabs.com/job/8199269/apply/?gh_jid=8199269",
       "posted_at": "2026-11-25T11:15:00-05:00",
       "source": "greenhouse",
       "tags": []
@@ -572,122 +518,32 @@
       "tags": []
     },
     {
-      "id": "workday-stryker-/job/Skawina-Poland/HR-Administration-Intern_R568706-1",
-      "company": "Stryker",
-      "title": "HR Administration Intern",
-      "location": "Skawina, Poland",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Skawina-Poland/HR-Administration-Intern_R568706-1",
+      "id": "workday-medtronic-/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958",
+      "company": "Medtronic",
+      "title": "Clinical Technologist Intern - Cardiovascular",
+      "location": "2 Locations",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958",
       "posted_at": "Posted 23 Days Ago",
       "source": "workday",
       "tags": []
     },
     {
-      "id": "workday-stryker-/job/Alcobendas-Spain/HR-Transformation-Intern_R575042",
-      "company": "Stryker",
-      "title": "HR Transformation Intern",
-      "location": "Alcobendas, Spain",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Alcobendas-Spain/HR-Transformation-Intern_R575042",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578456",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Roma, Rome Via Alexandre Gustave Eiffel 13/15",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578456",
-      "posted_at": "Posted 15 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Rome-Italy/Customer-Service-Intern_R578542",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Rome, Italy",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Rome-Italy/Customer-Service-Intern_R578542",
-      "posted_at": "Posted 15 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578454",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Roma, Rome Via Alexandre Gustave Eiffel 13/15",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578454",
-      "posted_at": "Posted 15 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Rome-Italy/Customer-Service-Intern_R578534",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Rome, Italy",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Rome-Italy/Customer-Service-Intern_R578534",
-      "posted_at": "Posted 14 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Selzach-Switzerland/Applications-Engineering-Intern_R579108",
-      "company": "Stryker",
-      "title": "Applications Engineering Intern",
-      "location": "Selzach, Switzerland",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Selzach-Switzerland/Applications-Engineering-Intern_R579108",
+      "id": "workday-medtronic-/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1",
+      "company": "Medtronic",
+      "title": "Intern: Customer Analytics & Digital Demand Generation",
+      "location": "Brampton, Ontario, Canada",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1",
       "posted_at": "Posted 2 Days Ago",
       "source": "workday",
       "tags": []
     },
     {
-      "id": "workday-stryker-/job/Rome-Italy/Customer-Service-Intern_R579151",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Rome, Italy",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Rome-Italy/Customer-Service-Intern_R579151",
-      "posted_at": "Posted Yesterday",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Warsaw-Poland/Intern--Professional-Affairs-Specialist_R576481",
-      "company": "Stryker",
-      "title": "Intern, Professional Affairs Specialist",
-      "location": "Warsaw, Poland",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Warsaw-Poland/Intern--Professional-Affairs-Specialist_R576481",
-      "posted_at": "Posted 23 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
-      "company": "Stryker",
-      "title": "R&D Engineering Intern",
-      "location": "Tempe, Arizona",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
-      "posted_at": "Posted 2 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Selzach-Switzerland/Project-Engineering-Intern--m-w-d-_R579107",
-      "company": "Stryker",
-      "title": "Project Engineering Intern (m/w/d)",
-      "location": "Selzach, Switzerland",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Selzach-Switzerland/Project-Engineering-Intern--m-w-d-_R579107",
-      "posted_at": "Posted 3 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Warsaw-Poland/Discover-Internship-Program--Record-to-Report--RTR-_R577627",
-      "company": "Stryker",
-      "title": "Discover Internship Program, Record to Report (RTR)",
-      "location": "Warsaw, Poland",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Warsaw-Poland/Discover-Internship-Program--Record-to-Report--RTR-_R577627",
-      "posted_at": "Posted 7 Days Ago",
+      "id": "workday-medtronic-/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
+      "company": "Medtronic",
+      "title": "Associate Clinical Experience (ACE) Intern \u2013 Summer 2027",
+      "location": "50 Locations",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
+      "posted_at": "Posted 11 Days Ago",
       "source": "workday",
       "tags": []
     }
