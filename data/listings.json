@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T21:51:27.841104+00:00",
-  "count": 47,
+  "generated_at": "2026-12-18T04:17:21.251428+00:00",
+  "count": 69,
   "listings": [
     {
       "id": "greenhouse-ginkgobioworks-5249264007",
@@ -132,6 +132,42 @@
       "source": "greenhouse",
       "tags": [
         "hardware"
+      ]
+    },
+    {
+      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467",
+      "company": "Amgen",
+      "title": "Grad Intern - Pathology Lab",
+      "location": "US - California - South San Francisco",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": [
+        "lab"
+      ]
+    },
+    {
+      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449",
+      "company": "Amgen",
+      "title": "Grad Intern - Computational Chemistry (summer 2027)",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": [
+        "computational"
+      ]
+    },
+    {
+      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
+      "company": "Amgen",
+      "title": "Grad Intern \u2013 Computational Chemistry\u00a0(summer 2027)",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": [
+        "computational"
       ]
     },
     {
@@ -492,6 +528,196 @@
       "url": "https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549",
       "posted_at": "2026-12-04T14:22:26-05:00",
       "source": "greenhouse",
+      "tags": []
+    },
+    {
+      "id": "workday-stryker-/job/Alcobendas-Spain/HR-Transformation-Intern_R575042",
+      "company": "Stryker",
+      "title": "HR Transformation Intern",
+      "location": "Alcobendas, Spain",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Alcobendas-Spain/HR-Transformation-Intern_R575042",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-stryker-/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578456",
+      "company": "Stryker",
+      "title": "Customer Service Intern",
+      "location": "Roma, Rome Via Alexandre Gustave Eiffel 13/15",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578456",
+      "posted_at": "Posted 22 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-stryker-/job/Rome-Italy/Customer-Service-Intern_R578542",
+      "company": "Stryker",
+      "title": "Customer Service Intern",
+      "location": "Rome, Italy",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Rome-Italy/Customer-Service-Intern_R578542",
+      "posted_at": "Posted 22 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-stryker-/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578454",
+      "company": "Stryker",
+      "title": "Customer Service Intern",
+      "location": "Roma, Rome Via Alexandre Gustave Eiffel 13/15",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578454",
+      "posted_at": "Posted 22 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-stryker-/job/Rome-Italy/Customer-Service-Intern_R579151",
+      "company": "Stryker",
+      "title": "Customer Service Intern",
+      "location": "Rome, Italy",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Rome-Italy/Customer-Service-Intern_R579151",
+      "posted_at": "Posted 8 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/Netherlands---Breda/Data---Analytics-Intern_R-261001",
+      "company": "Amgen",
+      "title": "Data & Analytics Intern",
+      "location": "Netherlands - Breda",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/Netherlands---Breda/Data---Analytics-Intern_R-261001",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Biostatistics--Summer-2027-_R-259820",
+      "company": "Amgen",
+      "title": "Grad Intern - Biostatistics (Summer 2027)",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Biostatistics--Summer-2027-_R-259820",
+      "posted_at": "Posted 9 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878",
+      "company": "Amgen",
+      "title": "Grad Intern - Inflammation (Summer 2027)",
+      "location": "US - California - South San Francisco",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878",
+      "posted_at": "Posted 30 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/United-States---Remote/Graduate-Intern---Regulatory-Affairs---Obesity_R-263453",
+      "company": "Amgen",
+      "title": "Graduate Intern - Regulatory Affairs - Obesity",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern---Regulatory-Affairs---Obesity_R-263453",
+      "posted_at": "Posted 6 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/United-States---Remote/Graduate-Intern---CMC--Summer-2027-_R-263380",
+      "company": "Amgen",
+      "title": "Graduate Intern - CMC (Summer 2027)",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern---CMC--Summer-2027-_R-263380",
+      "posted_at": "Posted 3 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/Canada---Ontario/Global-Medical-Affairs-Graduate-Intern_R-264649",
+      "company": "Amgen",
+      "title": "Global Medical Affairs Graduate Intern",
+      "location": "Canada - Ontario",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/Canada---Ontario/Global-Medical-Affairs-Graduate-Intern_R-264649",
+      "posted_at": "Posted 2 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871",
+      "company": "Amgen",
+      "title": "Grad Intern \u2013 Amgen Library (Summer 2027)",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/US---California---Thousand-Oaks/Undergrad-Clinical-Immunology-Intern--Summer-2027-_R-259640",
+      "company": "Amgen",
+      "title": "Undergrad Clinical Immunology Intern (Summer 2027)",
+      "location": "US - California - Thousand Oaks",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Undergrad-Clinical-Immunology-Intern--Summer-2027-_R-259640",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/US---California---South-San-Francisco/Translational-Sciences-undergrad-intern--Summer-2027-_R-260532",
+      "company": "Amgen",
+      "title": "Translational Sciences undergrad intern (Summer 2027)",
+      "location": "US - California - South San Francisco",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Translational-Sciences-undergrad-intern--Summer-2027-_R-260532",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-edwards-/job/Costa-Rica-Cartago-Wet-Plant/Occupational-Health-Intern_Req-53108",
+      "company": "Edwards",
+      "title": "Occupational Health Intern",
+      "location": "Costa Rica-Cartago-Wet Plant",
+      "url": "https://edwards.wd5.myworkdayjobs.com/job/Costa-Rica-Cartago-Wet-Plant/Occupational-Health-Intern_Req-53108",
+      "posted_at": "Posted Yesterday",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-dexcom-/job/San-Diego-California/XMLNAME-2027-US-Summer-Internship---Early-Interest_JR116511",
+      "company": "Dexcom",
+      "title": "2027 US Summer Internship - Early Interest",
+      "location": "San Diego, California",
+      "url": "https://dexcom.wd1.myworkdayjobs.com/job/San-Diego-California/XMLNAME-2027-US-Summer-Internship---Early-Interest_JR116511",
+      "posted_at": "Posted 8 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958",
+      "company": "Medtronic",
+      "title": "Clinical Technologist Intern - Cardiovascular",
+      "location": "2 Locations",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958",
+      "posted_at": "Posted 29 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1",
+      "company": "Medtronic",
+      "title": "Intern: Customer Analytics & Digital Demand Generation",
+      "location": "Brampton, Ontario, Canada",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1",
+      "posted_at": "Posted 8 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
+      "company": "Medtronic",
+      "title": "Associate Clinical Experience (ACE) Intern \u2013 Summer 2027",
+      "location": "50 Locations",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
+      "posted_at": "Posted 17 Days Ago",
+      "source": "workday",
       "tags": []
     }
   ]
