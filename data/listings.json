@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T11:44:22.152860+00:00",
-  "count": 52,
+  "generated_at": "2026-12-20T16:57:05.664997+00:00",
+  "count": 46,
   "listings": [
     {
       "id": "greenhouse-ginkgobioworks-5249264007",
@@ -482,66 +482,6 @@
       "url": "https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549",
       "posted_at": "2026-12-18T17:02:53-05:00",
       "source": "greenhouse",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Alcobendas-Spain/HR-Transformation-Intern_R575042",
-      "company": "Stryker",
-      "title": "HR Transformation Intern",
-      "location": "Alcobendas, Spain",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Alcobendas-Spain/HR-Transformation-Intern_R575042",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578456",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Roma, Rome Via Alexandre Gustave Eiffel 13/15",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578456",
-      "posted_at": "Posted 25 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Rome-Italy/Customer-Service-Intern_R578542",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Rome, Italy",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Rome-Italy/Customer-Service-Intern_R578542",
-      "posted_at": "Posted 25 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578454",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Roma, Rome Via Alexandre Gustave Eiffel 13/15",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Roma-Rome-Via-Alexandre-Gustave-Eiffel-1315/Customer-Service-Intern_R578454",
-      "posted_at": "Posted 25 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Rome-Italy/Customer-Service-Intern_R579151",
-      "company": "Stryker",
-      "title": "Customer Service Intern",
-      "location": "Rome, Italy",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Rome-Italy/Customer-Service-Intern_R579151",
-      "posted_at": "Posted 11 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Salt-Lake-City-Utah/R-D-Operations-Intern_R572768",
-      "company": "Stryker",
-      "title": "R&D Operations Intern",
-      "location": "Salt Lake City, Utah",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Salt-Lake-City-Utah/R-D-Operations-Intern_R572768",
-      "posted_at": "Posted 2 Days Ago",
-      "source": "workday",
       "tags": []
     }
   ]
