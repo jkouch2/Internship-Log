@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T20:57:08.753404+00:00",
-  "count": 52,
+  "generated_at": "2026-12-20T03:56:39.691194+00:00",
+  "count": 63,
   "listings": [
     {
       "id": "greenhouse-ginkgobioworks-5249264007",
@@ -132,6 +132,54 @@
       "source": "greenhouse",
       "tags": [
         "hardware"
+      ]
+    },
+    {
+      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467",
+      "company": "Amgen",
+      "title": "Grad Intern - Pathology Lab",
+      "location": "US - California - South San Francisco",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": [
+        "lab"
+      ]
+    },
+    {
+      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449",
+      "company": "Amgen",
+      "title": "Grad Intern - Computational Chemistry (summer 2027)",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": [
+        "computational"
+      ]
+    },
+    {
+      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
+      "company": "Amgen",
+      "title": "Grad Intern \u2013 Computational Chemistry\u00a0(summer 2027)",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": [
+        "computational"
+      ]
+    },
+    {
+      "id": "workday-amgen-/job/US---California---Thousand-Oaks/Grad-Intern---Protein-Engineering--Summer-2027-_R-261826",
+      "company": "Amgen",
+      "title": "Grad Intern \u2013 Protein Engineering (Summer 2027)",
+      "location": "US - California - Thousand Oaks",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Grad-Intern---Protein-Engineering--Summer-2027-_R-261826",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": [
+        "protein"
       ]
     },
     {
@@ -541,6 +589,76 @@
       "location": "Salt Lake City, Utah",
       "url": "https://stryker.wd1.myworkdayjobs.com/job/Salt-Lake-City-Utah/R-D-Operations-Intern_R572768",
       "posted_at": "Posted Yesterday",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878",
+      "company": "Amgen",
+      "title": "Grad Intern - Inflammation (Summer 2027)",
+      "location": "US - California - South San Francisco",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/United-States---Remote/Graduate-Intern---Regulatory-Affairs---Obesity_R-263453",
+      "company": "Amgen",
+      "title": "Graduate Intern - Regulatory Affairs - Obesity",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern---Regulatory-Affairs---Obesity_R-263453",
+      "posted_at": "Posted 8 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/United-States---Remote/Graduate-Intern---CMC--Summer-2027-_R-263380",
+      "company": "Amgen",
+      "title": "Graduate Intern - CMC (Summer 2027)",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern---CMC--Summer-2027-_R-263380",
+      "posted_at": "Posted 5 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871",
+      "company": "Amgen",
+      "title": "Grad Intern \u2013 Amgen Library (Summer 2027)",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---PKDM-BA--Summer-2027-_R-261206",
+      "company": "Amgen",
+      "title": "Grad Intern - PKDM-BA (Summer 2027)",
+      "location": "US - California - South San Francisco",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---PKDM-BA--Summer-2027-_R-261206",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Quantitative-Pharmacology--Summer-2027-_R-261804",
+      "company": "Amgen",
+      "title": "Grad Intern - Quantitative Pharmacology (Summer 2027)",
+      "location": "US - California - South San Francisco",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Quantitative-Pharmacology--Summer-2027-_R-261804",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-amgen-/job/US---California---Thousand-Oaks/Grad-Intern---Genetic-Medicines--Summer-2027-_R-261455",
+      "company": "Amgen",
+      "title": "Grad Intern \u2013 Genetic Medicines (Summer 2027)",
+      "location": "US - California - Thousand Oaks",
+      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Grad-Intern---Genetic-Medicines--Summer-2027-_R-261455",
+      "posted_at": "Posted 26 Days Ago",
       "source": "workday",
       "tags": []
     }
