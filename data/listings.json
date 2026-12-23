@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T13:14:27.757596+00:00",
-  "count": 44,
+  "generated_at": "2026-12-23T22:38:51.465248+00:00",
+  "count": 45,
   "listings": [
     {
       "id": "greenhouse-ginkgobioworks-5249264007",
@@ -462,6 +462,16 @@
       "url": "https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549",
       "posted_at": "2026-12-18T17:02:53-05:00",
       "source": "greenhouse",
+      "tags": []
+    },
+    {
+      "id": "workday-stryker-/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
+      "company": "Stryker",
+      "title": "R&D Engineering Intern",
+      "location": "Tempe, Arizona",
+      "url": "https://stryker.wd1.myworkdayjobs.com/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
+      "posted_at": "Posted 2 Days Ago",
+      "source": "workday",
       "tags": []
     }
   ]
