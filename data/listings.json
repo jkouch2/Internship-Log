@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T13:24:06.733155+00:00",
-  "count": 61,
+  "generated_at": "2026-12-24T22:34:00.259778+00:00",
+  "count": 47,
   "listings": [
     {
       "id": "greenhouse-ginkgobioworks-5249264007",
@@ -132,78 +132,6 @@
       "source": "greenhouse",
       "tags": [
         "hardware"
-      ]
-    },
-    {
-      "id": "workday-regeneron-/job/TARRYTOWN/Summer-2027-MD-Internship--Human-Genetics---Translational-Research_R54056-1",
-      "company": "Regeneron",
-      "title": "Summer 2027 MD Internship- Human Genetics & Translational Research",
-      "location": "2 Locations",
-      "url": "https://regeneron.wd1.myworkdayjobs.com/job/TARRYTOWN/Summer-2027-MD-Internship--Human-Genetics---Translational-Research_R54056-1",
-      "posted_at": "Posted Yesterday",
-      "source": "workday",
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467",
-      "company": "Amgen",
-      "title": "Grad Intern - Pathology Lab",
-      "location": "US - California - South San Francisco",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": [
-        "lab"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449",
-      "company": "Amgen",
-      "title": "Grad Intern - Computational Chemistry (summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": [
-        "computational"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
-      "company": "Amgen",
-      "title": "Grad Intern \u2013 Computational Chemistry\u00a0(summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": [
-        "computational"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/US---California---Thousand-Oaks/Grad-Intern---Protein-Engineering--Summer-2027-_R-261826",
-      "company": "Amgen",
-      "title": "Grad Intern \u2013 Protein Engineering (Summer 2027)",
-      "location": "US - California - Thousand Oaks",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Grad-Intern---Protein-Engineering--Summer-2027-_R-261826",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": [
-        "protein"
-      ]
-    },
-    {
-      "id": "workday-amgen-/job/United-States---Remote/Graduate-Intern-Computational-Biology--Summer-2027-_R-263478",
-      "company": "Amgen",
-      "title": "Graduate Intern Computational Biology (Summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern-Computational-Biology--Summer-2027-_R-263478",
-      "posted_at": "Posted 17 Days Ago",
-      "source": "workday",
-      "tags": [
-        "computational"
       ]
     },
     {
@@ -534,86 +462,6 @@
       "url": "https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549",
       "posted_at": "2026-12-18T17:02:53-05:00",
       "source": "greenhouse",
-      "tags": []
-    },
-    {
-      "id": "workday-stryker-/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
-      "company": "Stryker",
-      "title": "R&D Engineering Intern",
-      "location": "Tempe, Arizona",
-      "url": "https://stryker.wd1.myworkdayjobs.com/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
-      "posted_at": "Posted 3 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878",
-      "company": "Amgen",
-      "title": "Grad Intern - Inflammation (Summer 2027)",
-      "location": "US - California - South San Francisco",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/United-States---Remote/Graduate-Intern---Regulatory-Affairs---Obesity_R-263453",
-      "company": "Amgen",
-      "title": "Graduate Intern - Regulatory Affairs - Obesity",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern---Regulatory-Affairs---Obesity_R-263453",
-      "posted_at": "Posted 13 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/United-States---Remote/Graduate-Intern---CMC--Summer-2027-_R-263380",
-      "company": "Amgen",
-      "title": "Graduate Intern - CMC (Summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern---CMC--Summer-2027-_R-263380",
-      "posted_at": "Posted 10 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871",
-      "company": "Amgen",
-      "title": "Grad Intern \u2013 Amgen Library (Summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/US---California---South-San-Francisco/Grad-Intern---Quantitative-Pharmacology--Summer-2027-_R-261804",
-      "company": "Amgen",
-      "title": "Grad Intern - Quantitative Pharmacology (Summer 2027)",
-      "location": "US - California - South San Francisco",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---South-San-Francisco/Grad-Intern---Quantitative-Pharmacology--Summer-2027-_R-261804",
-      "posted_at": "Posted 30+ Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-amgen-/job/United-States---Remote/Grad-Intern---Regulatory-Writing--Summer-2027-_R-263680",
-      "company": "Amgen",
-      "title": "Grad Intern - Regulatory Writing (Summer 2027)",
-      "location": "United States - Remote",
-      "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Regulatory-Writing--Summer-2027-_R-263680",
-      "posted_at": "Posted 10 Days Ago",
-      "source": "workday",
-      "tags": []
-    },
-    {
-      "id": "workday-edwards-/job/Spain-Valencia-Plant/Internship-Program-Spain---Health---Safety-Intern_Req-53267-1",
-      "company": "Edwards",
-      "title": "Internship Program Spain - Health & Safety Intern",
-      "location": "Spain-Valencia Plant",
-      "url": "https://edwards.wd5.myworkdayjobs.com/job/Spain-Valencia-Plant/Internship-Program-Spain---Health---Safety-Intern_Req-53267-1",
-      "posted_at": "Posted 3 Days Ago",
-      "source": "workday",
       "tags": []
     },
     {
