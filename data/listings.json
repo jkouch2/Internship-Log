@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T05:10:53.683746+00:00",
-  "count": 57,
+  "generated_at": "2026-12-24T13:24:06.733155+00:00",
+  "count": 61,
   "listings": [
     {
       "id": "greenhouse-ginkgobioworks-5249264007",
@@ -140,7 +140,7 @@
       "title": "Summer 2027 MD Internship- Human Genetics & Translational Research",
       "location": "2 Locations",
       "url": "https://regeneron.wd1.myworkdayjobs.com/job/TARRYTOWN/Summer-2027-MD-Internship--Human-Genetics---Translational-Research_R54056-1",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted Yesterday",
       "source": "workday",
       "tags": [
         "research"
@@ -200,7 +200,7 @@
       "title": "Graduate Intern Computational Biology (Summer 2027)",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern-Computational-Biology--Summer-2027-_R-263478",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "source": "workday",
       "tags": [
         "computational"
@@ -542,7 +542,7 @@
       "title": "R&D Engineering Intern",
       "location": "Tempe, Arizona",
       "url": "https://stryker.wd1.myworkdayjobs.com/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -562,7 +562,7 @@
       "title": "Graduate Intern - Regulatory Affairs - Obesity",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern---Regulatory-Affairs---Obesity_R-263453",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -572,7 +572,7 @@
       "title": "Graduate Intern - CMC (Summer 2027)",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern---CMC--Summer-2027-_R-263380",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -602,7 +602,47 @@
       "title": "Grad Intern - Regulatory Writing (Summer 2027)",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Regulatory-Writing--Summer-2027-_R-263680",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-edwards-/job/Spain-Valencia-Plant/Internship-Program-Spain---Health---Safety-Intern_Req-53267-1",
+      "company": "Edwards",
+      "title": "Internship Program Spain - Health & Safety Intern",
+      "location": "Spain-Valencia Plant",
+      "url": "https://edwards.wd5.myworkdayjobs.com/job/Spain-Valencia-Plant/Internship-Program-Spain---Health---Safety-Intern_Req-53267-1",
+      "posted_at": "Posted 3 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958",
+      "company": "Medtronic",
+      "title": "Clinical Technologist Intern - Cardiovascular",
+      "location": "2 Locations",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1",
+      "company": "Medtronic",
+      "title": "Intern: Customer Analytics & Digital Demand Generation",
+      "location": "Brampton, Ontario, Canada",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1",
+      "posted_at": "Posted 15 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
+      "company": "Medtronic",
+      "title": "Associate Clinical Experience (ACE) Intern \u2013 Summer 2027",
+      "location": "50 Locations",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
+      "posted_at": "Posted 2 Days Ago",
       "source": "workday",
       "tags": []
     }
