@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T01:32:37.674776+00:00",
-  "count": 45,
+  "generated_at": "2026-12-29T14:39:59.080857+00:00",
+  "count": 50,
   "listings": [
     {
       "id": "greenhouse-ginkgobioworks-5249264007",
@@ -132,6 +132,18 @@
       "source": "greenhouse",
       "tags": [
         "hardware"
+      ]
+    },
+    {
+      "id": "workday-regeneron-/job/TARRYTOWN/Summer-2027-MD-Internship--Human-Genetics---Translational-Research_R54056-1",
+      "company": "Regeneron",
+      "title": "Summer 2027 MD Internship- Human Genetics & Translational Research",
+      "location": "2 Locations",
+      "url": "https://regeneron.wd1.myworkdayjobs.com/job/TARRYTOWN/Summer-2027-MD-Internship--Human-Genetics---Translational-Research_R54056-1",
+      "posted_at": "Posted 6 Days Ago",
+      "source": "workday",
+      "tags": [
+        "research"
       ]
     },
     {
@@ -472,6 +484,46 @@
       "url": "https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549",
       "posted_at": "2026-12-18T17:02:53-05:00",
       "source": "greenhouse",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958",
+      "company": "Medtronic",
+      "title": "Clinical Technologist Intern - Cardiovascular",
+      "location": "2 Locations",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1",
+      "company": "Medtronic",
+      "title": "Intern: Customer Analytics & Digital Demand Generation",
+      "location": "Brampton, Ontario, Canada",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1",
+      "posted_at": "Posted 20 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
+      "company": "Medtronic",
+      "title": "Associate Clinical Experience (ACE) Intern \u2013 Summer 2027",
+      "location": "50 Locations",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
+      "posted_at": "Posted 7 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/Brampton-Ontario-Canada/Intern--Non-Tech_R82759-1",
+      "company": "Medtronic",
+      "title": "Intern: Non-Tech",
+      "location": "Brampton, Ontario, Canada",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Brampton-Ontario-Canada/Intern--Non-Tech_R82759-1",
+      "posted_at": "Posted 20 Days Ago",
+      "source": "workday",
       "tags": []
     }
   ]
