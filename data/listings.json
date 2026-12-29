@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T15:45:53.083106+00:00",
-  "count": 44,
+  "generated_at": "2026-12-29T01:32:37.674776+00:00",
+  "count": 45,
   "listings": [
     {
       "id": "greenhouse-ginkgobioworks-5249264007",
@@ -401,6 +401,16 @@
       "location": "Somerville, MA",
       "url": "https://careers.formlabs.com/job/8400491/apply/?gh_jid=8400491",
       "posted_at": "2026-12-09T09:01:45-05:00",
+      "source": "greenhouse",
+      "tags": []
+    },
+    {
+      "id": "greenhouse-formlabs-8517789",
+      "company": "Formlabs",
+      "title": "Social Media Producer Intern (Summer 2027)",
+      "location": "Somerville, MA",
+      "url": "https://careers.formlabs.com/job/8517789/apply/?gh_jid=8517789",
+      "posted_at": "2026-12-28T18:17:11-05:00",
       "source": "greenhouse",
       "tags": []
     },
