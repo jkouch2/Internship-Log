@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T05:43:50.373352+00:00",
-  "count": 58,
+  "generated_at": "2027-01-01T14:38:05.011803+00:00",
+  "count": 63,
   "listings": [
     {
       "id": "greenhouse-ginkgobioworks-5249264007",
@@ -140,7 +140,7 @@
       "title": "Summer 2027 MD Internship- Human Genetics & Translational Research",
       "location": "2 Locations",
       "url": "https://regeneron.wd1.myworkdayjobs.com/job/TARRYTOWN/Summer-2027-MD-Internship--Human-Genetics---Translational-Research_R54056-1",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 9 Days Ago",
       "source": "workday",
       "tags": [
         "research"
@@ -200,7 +200,7 @@
       "title": "Graduate Intern Computational Biology (Summer 2027)",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern-Computational-Biology--Summer-2027-_R-263478",
-      "posted_at": "Posted 24 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "source": "workday",
       "tags": [
         "computational"
@@ -212,7 +212,7 @@
       "title": "Protein Chemistry Grad Intern-Summer 2027",
       "location": "US - California - Thousand Oaks",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Protein-Chemistry-Grad-Intern-Summer-2027_R-264386",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "source": "workday",
       "tags": [
         "protein"
@@ -574,7 +574,7 @@
       "title": "Graduate Intern - Regulatory Affairs - Obesity",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern---Regulatory-Affairs---Obesity_R-263453",
-      "posted_at": "Posted 20 Days Ago",
+      "posted_at": "Posted 21 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -584,7 +584,7 @@
       "title": "Graduate Intern - CMC (Summer 2027)",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Graduate-Intern---CMC--Summer-2027-_R-263380",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "source": "workday",
       "tags": []
     },
@@ -614,7 +614,57 @@
       "title": "Grad Intern - Regulatory Writing (Summer 2027)",
       "location": "United States - Remote",
       "url": "https://amgen.wd1.myworkdayjobs.com/job/United-States---Remote/Grad-Intern---Regulatory-Writing--Summer-2027-_R-263680",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958",
+      "company": "Medtronic",
+      "title": "Clinical Technologist Intern - Cardiovascular",
+      "location": "2 Locations",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958",
+      "posted_at": "Posted 30+ Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1",
+      "company": "Medtronic",
+      "title": "Intern: Customer Analytics & Digital Demand Generation",
+      "location": "Brampton, Ontario, Canada",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1",
+      "posted_at": "Posted 23 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
+      "company": "Medtronic",
+      "title": "Associate Clinical Experience (ACE) Intern \u2013 Summer 2027",
+      "location": "50 Locations",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
+      "posted_at": "Posted 10 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/Brampton-Ontario-Canada/Intern--Non-Tech_R82759-1",
+      "company": "Medtronic",
+      "title": "Intern: Non-Tech",
+      "location": "Brampton, Ontario, Canada",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Brampton-Ontario-Canada/Intern--Non-Tech_R82759-1",
+      "posted_at": "Posted 23 Days Ago",
+      "source": "workday",
+      "tags": []
+    },
+    {
+      "id": "workday-medtronic-/job/Heerlen-Limburg-Netherlands/Intern-Business-Support-Benelux_R70695-1",
+      "company": "Medtronic",
+      "title": "Business Support Intern Benelux",
+      "location": "2 Locations",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/job/Heerlen-Limburg-Netherlands/Intern-Business-Support-Benelux_R70695-1",
+      "posted_at": "Posted 24 Days Ago",
       "source": "workday",
       "tags": []
     }
